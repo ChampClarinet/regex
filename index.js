@@ -8,4 +8,4 @@ export const TEL = /^[08|02][0-9]{8,}$/;
 export const TIME = /\d{2}:\d{2}/;
 export const DATE_ISO = /^\d{4}-\d{2}-\d{2}$/;
 
-export const NUMERIC = /^\d+(\.\d+)*$/;
+export const NUMERIC = /^\d+(\.\d+)?$/;
