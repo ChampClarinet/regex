@@ -59,7 +59,7 @@ This regular expression matches ISO 8601 formatted date strings.
 ### Numeric
 
 ```javascript
-export const NUMERIC = /^\d+(\.\d+)*$/;
+export const NUMERIC = /^\d+(\.\d+)?$/;
 ```
 
 This regular expression matches numeric values, including integers and floating-point numbers.
